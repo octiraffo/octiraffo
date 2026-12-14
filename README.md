@@ -11,7 +11,3 @@
 ![](https://streak-stats.demolab.com/?user=octiraffo&theme=dark&hide_border=false)<br/>
 
 
----
-[![](https://komarev.com/ghpvc/?username=octiraffo&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
