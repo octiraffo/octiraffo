@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-![octiraffo's Stats](https://github-readme-stats.vercel.app/api?username=octiraffo&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
+![octiraffo's Streak](https://github-readme-streak-stats.herokuapp.com/?user=octiraffo&theme=vue-dark&hide_border=true)
