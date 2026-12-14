@@ -7,14 +7,3 @@
 # GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=octiraffo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=octiraffo&theme=dark&hide_border=false)<br/>
-
-
-<br clear="both">
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/octiraffo/octiraffo/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/octiraffo/octiraffo/pacman-output/breakout-contribution-graph.svg?game=breakout">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/octiraffo/octiraffo/pacman-output/breakout-contribution-graph.svg?game=breakout">
-</picture>
-
-###
